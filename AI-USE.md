@@ -2,7 +2,7 @@
 
 ## How this code was written
 
-jobbot was written by Jane Doe Garcia working with Claude (Anthropic) in Claude Code. The
+jobbot was written by Gonzalo Rosas Rojas working with Claude (Anthropic) in Claude Code. The
 author set the goals, approved the specifications and plans, and decides what runs and what is
 published; Claude wrote most of the code, the tests and the documents under that direction, test
 first, often working through an approved plan without stopping, and each plan ends with an
